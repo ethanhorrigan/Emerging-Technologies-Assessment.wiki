@@ -2,6 +2,12 @@
 
 This contains the project's explanation and the research conducted throughout the project.
 
+Links to Wiki Pages:
+
+* ### [Home](https://github.com/ethanhorrigan/Emerging-Technologies-Assessment/wiki)
+* ### [Model](https://github.com/ethanhorrigan/Emerging-Technologies-Assessment/wiki/Model)
+* ### [The Flask App](https://github.com/ethanhorrigan/Emerging-Technologies-Assessment/wiki/The-Flask-App)
+
 ## References
 
 * [Flask Instance](https://www.palletsprojects.com/p/flask/)
