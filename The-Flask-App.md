@@ -1,5 +1,3 @@
-# The Flask App
-I made the app with Html, Javascript & CSS
 
 * To link the CSS to my HTML https://flask.palletsprojects.com/en/1.1.x/tutorial/static/
 
