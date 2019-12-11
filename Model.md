@@ -1,3 +1,10 @@
+# The MNIST Dataset
+
+![Dataset](https://github.com/ethanhorrigan/Emerging-Technologies-Assessment/blob/master/resources/Dataset.PNG)
+
+Initially, I was using a downloaded dataset & gzip to open the dataset, but I opted for the keras.datasets instead as this was more efficient
+This dataset is made up of images of handwritten digits, 28x28 pixels in size.
+
 # Building the Model
 
 * Pixel vector will serve as the input
