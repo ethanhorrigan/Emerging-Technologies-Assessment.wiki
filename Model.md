@@ -1,3 +1,20 @@
+# Working examples of the Hand-Drawn images
+
+* The Original Hand-Drawn Image
+
+***
+
+![Original](https://github.com/ethanhorrigan/Emerging-Technologies-Assessment/blob/master/Model/OriginalImage.png)
+* The Resized Image
+
+***
+
+![Resized](https://github.com/ethanhorrigan/Emerging-Technologies-Assessment/blob/master/Model/ResizedImage.png)
+* Finally, What the model had to predict
+
+***
+
+![Predict](https://github.com/ethanhorrigan/Emerging-Technologies-Assessment/blob/master/Model/image.png)
 # The MNIST Dataset
 
 ![Dataset](https://github.com/ethanhorrigan/Emerging-Technologies-Assessment/blob/master/resources/Dataset.PNG)
